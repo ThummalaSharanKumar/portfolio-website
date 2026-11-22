@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sharan Kumar Thummala</title>
+<meta name="description" content="Sharan Kumar Thummala: AI and software engineer. Builds LLM pipelines, Python backends and ML applications. Final-year CS (AI & ML) at CBIT, Hyderabad.">
+<meta name="theme-color" content="#050A1C">
+<meta property="og:title" content="Sharan Kumar Thummala">
+<meta property="og:description" content="LLM pipelines that keep working when the model doesn't.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23050A1C'/><circle cx='11' cy='12' r='2.4' fill='%237B96FF'/><circle cx='21' cy='9' r='1.6' fill='%23EAF0FF'/><circle cx='19' cy='21' r='2' fill='%23EAF0FF'/><path d='M11 12 21 9M11 12l8 9' stroke='%237B96FF' stroke-width='1' opacity='.7'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas class="field" id="field" aria-hidden="true"></canvas>
+<div class="glow" aria-hidden="true"><span class="glow__a"></span><span class="glow__b"></span></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="ring" id="ring" aria-hidden="true"></div>
+
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Sharan Kumar Thummala, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="11" r="3" class="a"/><circle cx="23" cy="8" r="2"/><circle cx="21" cy="23" r="2.6"/><path d="M9 11 23 8M9 11l12 12"/></svg>
+    <span>Sharan Thummala</span>
+  </a>
+  <nav aria-label="Sections">
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li class="only-m"><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn--small" href="#contact" data-magnet>Contact me</a>
+  <button class="nav__menu" id="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+</header>
+
+<main id="top">
+
+  <!-- HERO ------------------------------------------------------------- -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <p class="tag"><span class="tag__dot"></span>Open to software and AI engineering internships</p>
+      <h1 class="hero__name" id="hero-name"><span class="line">Sharan Kumar</span><span class="line">Thummala</span></h1>
+      <p class="hero__pitch">I build LLM pipelines that keep working when the model doesn't, plus the Python backends and ML apps around them. Final-year CS (AI &amp; ML) at CBIT, Hyderabad.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#projects" data-magnet>See my projects</a>
+        <a class="btn btn--ghost" href="#contact" data-magnet>Contact me</a>
+        <span class="hero__social">
+          <a href="https://github.com/ThummalaSharanKumar" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/sharan-kumar-thummala" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ------------------------------------------------------------ -->
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <div>
+        <h2 class="h2" id="about-h" data-split>About</h2>
+        <div class="about__text" data-rise>
+          <p>I like the unglamorous part of AI work: making a model's output something a system can trust. My main project reads Indian securities regulations and turns them into structured, checkable obligations, with batching, parse-failure fallbacks and retries so a bad response slows the run down instead of breaking it.</p>
+          <p>Around that I build Python backends, SQL data layers and the occasional deployed ML app. I learn new tools straight from their docs, and outside code I have run operations for an EdTech startup and co-founded a trading company.</p>
+        </div>
+      </div>
+      <dl class="facts" data-rise>
+        <div><dt>Based in</dt><dd>Hyderabad, India</dd></div>
+        <div><dt>Studying</dt><dd>B.E. Computer Science (AI &amp; ML), CBIT, graduating 2027</dd></div>
+        <div><dt>CGPA</dt><dd>8.76 / 10</dd></div>
+        <div><dt>Focus</dt><dd>LLM pipelines, Python backends, applied ML</dd></div>
+        <div><dt>Looking for</dt><dd>Software and AI engineering internships</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- PROJECTS --------------------------------------------------------- -->
+  <section class="sec" id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="h2" id="projects-h" data-split>Projects</h2>
+        <p class="sec__dek" data-rise>Five projects, from a regulator-grade LLM pipeline to a matching engine in progress. Each one says what the problem was, what I built and what came out of it.</p>
+      </header>
+
+      <!-- RegOps -->
+      <article class="case" data-card>
+        <div class="case__body">
+          <p class="case__kind">LLM pipeline. SEBI TechSprint, prototype round</p>
+          <h3 class="h3">RegOps</h3>
+          <p class="case__lede">Turns SEBI circular PDFs into compliance obligations a team can act on, each traceable to the clause it came from.</p>
+          <dl class="psr">
+            <div><dt>Problem</dt><dd>Circulars are long PDFs, and every new version quietly changes a few duties. Finding them by hand is slow and easy to get wrong.</dd></div>
+            <div><dt>What I built</dt><dd>A three-stage pipeline: clause splitting (pdfplumber and regex, with a paragraph fallback), extraction of each obligation as schema-structured JSON, and a change-detection agent that labels obligations new, amended or unchanged with a one-line reason.</dd></div>
+            <div><dt>Making it reliable</dt><dd>Ten clauses per model call, falling back to one at a time when output won't parse. One provider-agnostic client for Claude and Gemini. Exponential backoff with jitter on HTTP 429 and 503.</dd></div>
+          </dl>
+          <ul class="stack"><li>Python</li><li>Claude API</li><li>Gemini API</li><li>pdfplumber</li><li>Streamlit</li></ul>
+          <p class="links"><a class="link" href="https://github.com/ThummalaSharanKumar/RegOps">View code on GitHub</a></p>
+        </div>
+        <figure class="case__media">
+          <div class="record">
+            <div class="record__clause">Regulation 20, page 23: <q>Before undertaking any inspection under regulation 19, the Board shall give a reasonable notice to the stock broker for that purpose.</q></div>
+<pre><code>{
+  <span class="k">"clause"</span>:     <span class="v">"Regulation 20"</span>,
+  <span class="k">"type"</span>:       <span class="v">"Governance"</span>,
+  <span class="k">"who"</span>:        <span class="v">"Board"</span>,
+  <span class="k">"frequency"</span>:  <span class="v">"on event"</span>,
+  <span class="k">"confidence"</span>: <span class="v">0.99</span>,
+  <span class="k">"status"</span>:     <span class="v">"verified"</span>
+}</code></pre>
+          </div>
+          <figcaption>One clause in, one record out. A real row from the RegOps obligations register.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Capstone -->
+      <article class="case case--flip" data-card>
+        <div class="case__body">
+          <p class="case__kind">Capstone. Two-person team</p>
+          <h3 class="h3">Financial Regulation Infrastructure Platform</h3>
+          <p class="case__lede">RegOps grown into a platform for portfolio managers: verified obligations, amendment tracking, firm mapping and performance reporting.</p>
+          <dl class="psr">
+            <div><dt>My part</dt><dd>The deterministic layer that must never guess: firm-applicability mapping with fiscal-year deadline logic, FastAPI services, PostgreSQL and Neo4j behind Docker Compose, and a time-weighted return (TWRR) engine with strict input validation and unit tests.</dd></div>
+            <div><dt>Result</dt><dd>The TWRR engine reproduces SEBI's published worked example (14.7157%). The Critic agent, which checks every extraction against its source clause, became a paper submitted to NEXAI 2027 (Springer LNNS), now under review.</dd></div>
+          </dl>
+          <ul class="stack"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Neo4j</li><li>pandas</li><li>Docker Compose</li><li>pytest</li></ul>
+          <p class="links"><a class="link" href="https://github.com/ThummalaSharanKumar/Finance-regulation-infrastructure-platform">View code on GitHub</a></p>
+        </div>
+        <figure class="case__media">
+          <div class="shot"><img src="assets/regops-cockpit.webp" width="1440" height="900" alt="The platform's cockpit: counts of obligations in force, items awaiting review, deadlines, the latest regulation comparison and the latest TWRR, with flagged extractions listed below." loading="lazy"></div>
+          <figcaption>The cockpit: what needs review, what changed between regulation versions, and the latest return.</figcaption>
+        </figure>
+      </article>
+
+      <!-- TWRR live demo (pinned) -->
+      <section class="ledger-pin" id="ledger" aria-labelledby="ledger-h">
+        <div class="ledger" data-card>
+          <div class="ledger__left">
+            <h3 class="ledger__h" id="ledger-h">Try it: the TWRR engine, running in this page</h3>
+            <p class="ledger__label">Linked TWRR, 2019</p>
+            <p class="ledger__figure"><span id="tw-fig">0.0000</span><small>%</small></p>
+            <p class="ledger__verdict" id="tw-verdict">Scroll to step through SEBI's worked example, one valuation at a time.</p>
+            <p class="ledger__formula" id="tw-formula" aria-hidden="true">(ending − beginning − contribution + withdrawal) ÷ (beginning + contribution − withdrawal)</p>
+          </div>
+          <div class="ledger__right">
+            <table>
+              <caption>Inputs from SEBI's FAQ for Portfolio Managers (28 Oct 2020), Annexure 1. Each return is computed live with the engine's formula.</caption>
+              <thead><tr><th scope="col">Date</th><th scope="col">NAV (₹ lakh)</th><th scope="col" class="hide-s">Net flow</th><th scope="col">Sub-period return</th></tr></thead>
+              <tbody id="tw-rows"></tbody>
+            </table>
+            <svg class="ledger__chain" id="tw-chain" viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true">
+              <line class="base" x1="0" y1="40" x2="600" y2="40"/>
+              <polyline class="line" points=""/>
+              <circle r="4" cx="0" cy="40"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smaller projects -->
+      <div class="grid">
+        <article class="card card--wide" data-card data-tilt>
+          <p class="case__kind">Machine learning. Deployed</p>
+          <h3 class="h3 h3--sm">Mentor's Eye</h3>
+          <p>Predicts which students are at risk of dropping out, so mentors know whom to talk to first. I built every layer: data ingestion, a Random Forest classifier, a REST API and a SQLite schema.</p>
+          <p class="big"><span data-count="90">90</span>%+ <span>accuracy on about 300 students</span></p>
+          <ul class="stack"><li>Python</li><li>scikit-learn</li><li>REST API</li><li>SQLite</li><li>Vercel</li></ul>
+          <p class="links">
+            <a class="btn btn--small" href="https://mentors-eye.vercel.app" data-magnet>Open the live app</a>
+            <a class="link" href="https://github.com/ThummalaSharanKumar/AI_Student_Dropout_prediction">Code</a>
+          </p>
+        </article>
+
+        <article class="card" data-card data-tilt>
+          <p class="case__kind">Research</p>
+          <h3 class="h3 h3--sm">Brain tumour detection from hyperspectral images</h3>
+          <div class="bands" id="bands"><canvas id="bands-canvas" role="img" aria-label="826 spectral bands reducing to 15 principal components"></canvas>
+            <p class="bands__label" id="bands-count"><b>826</b> spectral bands</p></div>
+          <p>PCA cuts 826 bands to about 15, then a U-Net in PyTorch segments tumour tissue on the HSI-BT dataset. Research-stage: sensitivity is the weak number, so I report it first.</p>
+          <dl class="metrics">
+            <div class="weak"><dt>Sensitivity</dt><dd>56.8%</dd></div>
+            <div><dt>Specificity</dt><dd>93.9%</dd></div>
+            <div><dt>Accuracy</dt><dd>76%</dd></div>
+            <div><dt>Dice</dt><dd>0.42</dd></div>
+          </dl>
+          <p class="links"><a class="link" href="https://github.com/ThummalaSharanKumar/BrainTumorHSI">Code</a></p>
+        </article>
+
+        <article class="card card--full" data-card data-tilt>
+          <div class="card__split">
+            <div>
+              <p class="case__kind">Systems. In development</p>
+              <h3 class="h3 h3--sm">Distributed matching and streaming platform</h3>
+              <p>An order book with price-time priority matching, cancellation, best bid and ask, and spread, all tested. Next, the matching core moves to C++ behind pybind11, with Apache Kafka carrying the event stream.</p>
+              <ul class="stack"><li>Python</li><li>C++</li><li>pybind11</li><li>Apache Kafka</li><li>pytest</li></ul>
+              <p class="links"><a class="link" href="https://github.com/ThummalaSharanKumar/distributed-matching-platform">Code</a></p>
+            </div>
+            <div class="book">
+              <table>
+                <caption>Sample book, illustrative values. At the same price, the earlier order fills first.</caption>
+                <thead><tr><th scope="col">Side</th><th scope="col">Price</th><th scope="col">Qty</th><th scope="col">Time</th></tr></thead>
+                <tbody id="book-rows"></tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE ------------------------------------------------------- -->
+  <section class="sec" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="h2" id="exp-h" data-split>Experience</h2>
+      </header>
+      <ol class="timeline" id="timeline">
+        <li data-rise>
+          <h3 class="h3 h3--xs">India Operations Lead</h3>
+          <p class="where">WorldLynk Limited, a London-based EdTech startup</p>
+          <p>Lead Indian operations. Onboarded 222+ students in a single week at a conversion rate above 30%, and signed MoUs with several Indian universities.</p>
+        </li>
+        <li data-rise>
+          <h3 class="h3 h3--xs">Co-founder</h3>
+          <p class="where">BlueHawk Minerals Pvt. Ltd.</p>
+          <p>Co-founded an international mineral import and export firm, set up to make cross-border trade simpler.</p>
+        </li>
+        <li data-rise>
+          <h3 class="h3 h3--xs">Finance &amp; Purchase Head</h3>
+          <p class="where">Chaitanya Kreeda, CBIT</p>
+          <p>Formerly Head of Cinematography, leading a team of 25+. Helped host AURA 2026: 8,000+ footfall, 200+ organisers and a budget above ₹15 lakh.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- EDUCATION -------------------------------------------------------- -->
+  <section class="sec" id="education" aria-labelledby="edu-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="h2" id="edu-h" data-split>Education</h2>
+      </header>
+      <div class="edu">
+        <article class="edu__main" data-card data-tilt>
+          <h3 class="h3 h3--sm">B.E. Computer Science (AI &amp; ML)</h3>
+          <p class="where">Chaitanya Bharathi Institute of Technology, Hyderabad. 2023 to 2027</p>
+          <p class="big"><span data-count="8.76" data-dp="2">8.76</span> <span>CGPA out of 10</span></p>
+        </article>
+        <ul class="edu__list" data-rise>
+          <li><b>JEE Main</b> 97th percentile</li>
+          <li><b>Olympiads</b> Qualified PRMO and IOQM</li>
+          <li><b>Research</b> Paper on the RegOps Critic agent submitted to NEXAI 2027, under review</li>
+          <li><b>Certified</b> Oracle Cloud Infrastructure 2025 AI Foundations Associate</li>
+          <li><b>Certified</b> Google Data Analytics Professional Certificate</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS ----------------------------------------------------------- -->
+  <section class="sec" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="h2" id="skills-h" data-split>Skills</h2>
+      </header>
+      <div class="skills" data-rise>
+        <div><h3>LLMs</h3><ul class="stack stack--lg"><li>Prompt design for structured JSON</li><li>Output schemas and parsing</li><li>Semantic classification</li><li>Claude API</li><li>Gemini API</li><li>Retries and backoff</li></ul></div>
+        <div><h3>Backend and data</h3><ul class="stack stack--lg"><li>Python</li><li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>REST APIs</li><li>SQL</li><li>PostgreSQL</li><li>SQLite</li><li>Neo4j</li><li>pandas</li></ul></div>
+        <div><h3>Machine learning</h3><ul class="stack stack--lg"><li>scikit-learn</li><li>PyTorch</li><li>PCA</li><li>Model evaluation</li></ul></div>
+        <div><h3>Tools and languages</h3><ul class="stack stack--lg"><li>Docker Compose</li><li>Git and GitHub</li><li>Linux</li><li>Java</li><li>C++</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT ---------------------------------------------------------- -->
+  <section class="sec contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 class="contact__h" id="contact-h" data-split>Hiring for an internship? Let's talk.</h2>
+      <p class="sec__dek" data-rise>Email is fastest. My code is on GitHub, and the rest of my story is on LinkedIn.</p>
+      <div class="contact__actions" data-rise>
+        <a class="btn btn--big" href="mailto:thummalasharan@gmail.com" data-magnet>Email me</a>
+        <button class="btn btn--ghost btn--big" id="copy" data-magnet data-email="thummalasharan@gmail.com">Copy email address</button>
+        <span class="copied" id="copied" role="status"></span>
+      </div>
+      <p class="contact__links" data-rise>
+        <a class="link" href="https://github.com/ThummalaSharanKumar">GitHub</a>
+        <a class="link" href="https://www.linkedin.com/in/sharan-kumar-thummala">LinkedIn</a>
+        <a class="link" href="mailto:thummalasharan@gmail.com">thummalasharan@gmail.com</a>
+      </p>
+    </div>
+    <footer class="wrap foot">
+      <p>Sharan Kumar Thummala, Hyderabad, 2026.</p>
+      <p>Built by hand with GSAP. Move your cursor over the background.</p>
+    </footer>
+  </section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
