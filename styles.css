@@ -338,3 +338,22 @@ figcaption { margin-top: .8rem; font-size: .85rem; color: var(--faint); }
   .glow span, .tag__dot { animation: none; }
   .timeline::after { transform: scaleY(1); }
 }
+
+/* ------------------------------------------------- Nod Pass: how a nod works */
+.case--startup { border-color: rgba(91,124,255,.32); background: linear-gradient(160deg, rgba(26,40,104,.85), rgba(10,18,48,.7)); }
+.nodflow { list-style: none; margin: 0; padding: 0; counter-reset: nod; display: grid; gap: .75rem; position: relative; }
+.nodflow::before { content: ""; position: absolute; left: 1.05rem; top: 1.2rem; bottom: 1.2rem; width: 1px; background: linear-gradient(var(--accent), var(--teal)); opacity: .5; }
+.nodflow li {
+  counter-increment: nod; position: relative; display: grid; grid-template-columns: 2.1rem 1fr; column-gap: 1rem;
+  padding: 1rem 1.1rem 1rem .9rem; border-radius: var(--r); background: rgba(3,7,22,.55); border: 1px solid var(--line);
+  transition: border-color .2s var(--ease), background-color .2s var(--ease);
+}
+.nodflow li:hover { border-color: rgba(91,124,255,.5); background: rgba(16,27,66,.7); }
+.nodflow li::before {
+  content: counter(nod); grid-row: 1 / span 2; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  background: var(--royal); color: #fff; font-family: var(--display); font-weight: 650; font-size: .95rem; position: relative; z-index: 1;
+  box-shadow: 0 0 0 4px rgba(5,10,28,.9);
+}
+.nodflow b { font-family: var(--display); font-weight: 620; font-size: 1.05rem; letter-spacing: -0.01em; }
+.nodflow span { color: var(--soft); font-size: .92rem; line-height: 1.5; }
+.timeline li p:not(.where) { margin: 0 0 .6rem; color: var(--soft); max-width: 60ch; }

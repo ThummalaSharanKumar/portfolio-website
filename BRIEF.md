@@ -10,7 +10,7 @@
 1. Hero: name, availability, one-line pitch, two actions (projects, contact), GitHub and LinkedIn.
 2. About: short bio plus quick facts (location, degree, CGPA, focus, what they're looking for).
 3. Projects, as case studies (problem, what I built, result) with stack and code links:
-   RegOps; Financial Regulation Platform + live TWRR demo; Mentor's Eye (live); HSI brain tumour; matching platform.
+   Nod Pass (startup, co-founder, nodpass.org; repo private so no code link); RegOps; Financial Regulation Platform + live TWRR demo; Mentor's Eye (live); HSI brain tumour; matching platform.
 4. Experience as a timeline.
 5. Education, research and certifications.
 6. Skills, grouped.
@@ -24,3 +24,7 @@
 
 ## Stack
 Plain HTML/CSS/JS. GSAP 3.13 (ScrollTrigger, SplitText), Lenis 1.1.13, from CDNs. No build step.
+
+## Update 2026-11-26
+- Added Nod Pass as the first project (case study plus a real run from the demo network) and as the first Experience entry.
+- WorldLynk entry now covers operations plus platform maintenance and development since Nov 2026. Never publish WorldLynk security details.

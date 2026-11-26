@@ -69,7 +69,7 @@
         <h2 class="h2" id="about-h" data-split>About</h2>
         <div class="about__text" data-rise>
           <p>I like the unglamorous part of AI work: making a model's output something a system can trust. My main project reads Indian securities regulations and turns them into structured, checkable obligations, with batching, parse-failure fallbacks and retries so a bad response slows the run down instead of breaking it.</p>
-          <p>Around that I build Python backends, SQL data layers and the occasional deployed ML app. I learn new tools straight from their docs, and outside code I have run operations for an EdTech startup and co-founded a trading company.</p>
+          <p>Around that I build Python backends, SQL data layers and the occasional deployed ML app. I learn new tools straight from their docs. Right now I'm co-founding Nod Pass, a trust layer for AI agents, and leading operations and platform development at WorldLynk, a UK EdTech startup.</p>
         </div>
       </div>
       <dl class="facts" data-rise>
@@ -87,8 +87,33 @@
     <div class="wrap">
       <header class="sec__head">
         <h2 class="h2" id="projects-h" data-split>Projects</h2>
-        <p class="sec__dek" data-rise>Five projects, from a regulator-grade LLM pipeline to a matching engine in progress. Each one says what the problem was, what I built and what came out of it.</p>
+        <p class="sec__dek" data-rise>Six projects, from a startup that lets people trust their AI agents to a matching engine in progress. Each one says what the problem was, what I built and what came out of it.</p>
       </header>
+
+      <!-- Nod Pass -->
+      <article class="case case--startup" data-card>
+        <div class="case__body">
+          <p class="case__kind">Startup. AI agent security. Co-founder</p>
+          <h3 class="h3">Nod Pass</h3>
+          <p class="case__lede">A trust layer for AI agents: proof that a human authorised what an agent does, and proof of how well it has done it before.</p>
+          <dl class="psr">
+            <div><dt>Problem</dt><dd>AI agents are starting to book, buy and email on people's behalf. The other side can't tell whether a person really approved the deal, or whether the agent has a record worth trusting.</dd></div>
+            <div><dt>How it works</dt><dd>An agent asks its owner for a "nod". The owner's device signs it, bound to the exact counterparty, amount and reference, and it can be used once. Only outcomes the other side confirms go into the agent's passport, which the next buyer can check.</dd></div>
+            <div><dt>Where it is</dt><dd>A working server with a signed, hash-chained audit log, an MCP server so any agent can use it, and 13 tests that attack the trust rules. Live at nodpass.org with its API and a waitlist.</dd></div>
+          </dl>
+          <ul class="stack"><li>Python</li><li>Ed25519 signatures</li><li>SQLite</li><li>MCP</li><li>Caddy</li><li>Linux VPS</li></ul>
+          <p class="links"><a class="btn btn--small" href="https://nodpass.org" data-magnet>Visit nodpass.org</a></p>
+        </div>
+        <figure class="case__media">
+          <ol class="nodflow" aria-label="How a nod works">
+            <li><b>Agent asks</b><span>Atlas, a buyer's agent, picks Courier9's £3,950 quote for shipment FX-2291 and asks its owner for a nod.</span></li>
+            <li><b>Owner nods</b><span>Dana's phone signs exactly that deal, £3,950 with Courier9, with the key on the phone.</span></li>
+            <li><b>Booking must match</b><span>Procurement tries to book it at £4,200. Nod refuses: the details differ from what was nodded.</span></li>
+            <li><b>Receipt and passport</b><span>Booked again at £3,950, Nod verifies the nod and issues a signed receipt. Confirmed delivery goes into Courier9's passport.</span></li>
+          </ol>
+          <figcaption>A real run from the prototype's five-agent demo network.</figcaption>
+        </figure>
+      </article>
 
       <!-- RegOps -->
       <article class="case" data-card>
@@ -223,9 +248,15 @@
       </header>
       <ol class="timeline" id="timeline">
         <li data-rise>
-          <h3 class="h3 h3--xs">India Operations Lead</h3>
+          <h3 class="h3 h3--xs">Co-founder</h3>
+          <p class="where">Nod Pass, a trust layer for AI agents</p>
+          <p>Building the product and running it in production: the trust server, the agent integrations, and the live site and API at nodpass.org.</p>
+        </li>
+        <li data-rise>
+          <h3 class="h3 h3--xs">India Operations Lead, now also leading platform development</h3>
           <p class="where">WorldLynk Limited, a London-based EdTech startup</p>
           <p>Lead Indian operations. Onboarded 222+ students in a single week at a conversion rate above 30%, and signed MoUs with several Indian universities.</p>
+          <p>Since November 2026 my team also maintains and develops the platform for international students in the UK: the web app, the AI assistant Nova, the payments gateway and the data pipelines behind jobs, housing and events.</p>
         </li>
         <li data-rise>
           <h3 class="h3 h3--xs">Co-founder</h3>
